@@ -8,7 +8,7 @@
 
 <!--
   BEFORE PUBLISHING — search the file for "TODO":
-  1. Sign-up form ............ hosted by HubSpot and embedded in the SIGN-UP section; edit it in HubSpot
+  1. Sign-up form ............ the Register buttons open the ArtMath sign-up page (app.artmath.org) with the challenge invitation code
   2. Rewards ................. winner selection is not described on the page beyond the FAQ answer; confirm it
   3. Eligibility ............. confirm the challenge is open nationally (FAQ: Who can join?)
   4. Credit card ............. once confirmed, add "No credit card required." (FAQ: Is it really free?)
@@ -82,7 +82,7 @@
   .mmr .about { max-width: 760px; }
   .mmr .about p { margin-top: 14px; font-size: 1.1rem; }
   .mmr .about .awards { font-size: 0.98rem; }
-  .mmr .textlink, .mmr .faq a, .mmr .form-fallback a { color: var(--mmr-accent-dark); font-weight: 700; }
+  .mmr .textlink, .mmr .faq a { color: var(--mmr-accent-dark); font-weight: 700; }
   .mmr #about-artmath { padding-bottom: 8px; }
   .mmr .footlinks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-bottom: 10px; }
   .mmr .hero h1 { margin-top: 14px; }
@@ -226,8 +226,8 @@
   .mmr .grades input:focus-visible + span { outline: 3px solid var(--mmr-teal); outline-offset: 1px; }
   .mmr .submit { grid-column: 1 / -1; text-align: center; margin-top: 8px; }
 
-  .mmr .hs-form-frame { min-height: 520px; }
-  .mmr .form-fallback { text-align: center; font-size: 0.95rem; margin-top: 14px; }
+  .mmr .signup-lede { text-align: center; font-size: 1.1rem; margin: 14px auto 0; max-width: 46ch; }
+  .mmr .signup-cta { text-align: center; margin-top: 28px; }
 
   .mmr footer { padding: 28px 0 44px; font-size: 0.92rem; text-align: center; }
   .mmr footer a { color: var(--mmr-teal); }
@@ -281,7 +281,7 @@
         <p class="lede">Take a textbook problem or a question your students missed and turn it into a real-world story they'll want to solve.</p>
         <p class="win">Win a $500 Classroom Makeover Award</p>
         <div class="hero-cta">
-          <a class="btn" href="#signup">Register here — it's free</a>
+          <a class="btn" href="https://app.artmath.org/#/sign-up?invitationCode=BjDtXn-4aVhYd" target="_blank" rel="noopener">Register here — it's free</a>
           <p class="hero-note">Grades 4–8 · December – February</p>
         </div>
       </div>
@@ -511,11 +511,9 @@
     <div class="wrap">
       <div class="signup-box">
 
-        <!-- Registration form: hosted by HubSpot (portal 248165797, form 69a4af4b-c3e4-4886-8ed7-0bb3c9221a6f).
-             Edit the fields, heading and thank-you message in HubSpot; this page picks up the changes. -->
-        <script src="https://js-na2.hsforms.net/forms/embed/248165797.js" defer></script>
-        <div class="hs-form-frame" data-region="na2" data-form-id="69a4af4b-c3e4-4886-8ed7-0bb3c9221a6f" data-portal-id="248165797"></div>
-        <p class="form-fallback">Form not showing? <a href="https://43r1yd.share-na2.hsforms.com/2aaSvS8PkSIaO1wuzySIabw" target="_blank" rel="noopener">Open the registration form</a>.</p>
+        <h2>Register for the Problem Makeover Challenge</h2>
+        <p class="signup-lede">Create your free ArtMath account to join. It takes a minute.</p>
+        <p class="signup-cta"><a class="btn" href="https://app.artmath.org/#/sign-up?invitationCode=BjDtXn-4aVhYd" target="_blank" rel="noopener">Register — it's free</a></p>
 
       </div>
     </div>
