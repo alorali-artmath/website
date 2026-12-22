@@ -139,6 +139,15 @@
   .mmr .num { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.08em; color: var(--mmr-accent); }
   .mmr .steps h3 { margin: 6px 0 8px; }
 
+  /* Video */
+  .mmr .video { margin: 44px auto 0; max-width: 880px; scroll-margin-top: 24px; }
+  .mmr .video video {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--mmr-ink);
+    border: 1px solid var(--mmr-line); border-radius: 20px; box-shadow: 0 18px 40px -24px rgba(27, 37, 64, 0.35);
+  }
+  .mmr .video figcaption { margin-top: 12px; text-align: center; font-size: 0.95rem; }
+  .mmr .watch { margin-top: 10px; font-size: 0.98rem; }
+
   /* Dates */
   .mmr .dates { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .mmr .dates li { border-left: 3px solid var(--mmr-accent); padding: 2px 0 2px 16px; }
@@ -283,6 +292,7 @@
         <div class="hero-cta">
           <a class="btn" href="https://app.artmath.org/#/sign-up?invitationCode=BjDtXn-4aVhYd" target="_blank" rel="noopener">Register here — it's free</a>
           <p class="hero-note">Grades 4–8 · December – February</p>
+          <p class="watch"><a class="textlink" href="#video"><span aria-hidden="true">▶ </span>Watch the 2-minute video</a></p>
         </div>
       </div>
 
@@ -347,6 +357,13 @@
             <p>Publish your problem for other teachers, then try it with your class.</p>
           </li>
         </ol>
+        <figure class="video" id="video">
+          <video controls playsinline preload="metadata" width="1920" height="1080" poster="problem-makeover-challenge-poster.jpg" aria-label="Problem Makeover Challenge: a 2-minute walkthrough">
+            <source src="problem-makeover-challenge.mp4" type="video/mp4">
+            <a href="problem-makeover-challenge.mp4">Watch the Problem Makeover Challenge video (MP4)</a>
+          </video>
+          <figcaption>See a makeover from start to finish in 2 minutes.</figcaption>
+        </figure>
       </div>
 
       <div class="block" id="dates">
